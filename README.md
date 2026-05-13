@@ -2,20 +2,6 @@
 
 Production-grade AI system for automated resume screening, candidate ranking, and skill gap analysis.
 
-**Author:** Aluka Precious Oluchukwu  
-**Machine Learning Engineer — Port Harcourt, Nigeria**
-
-**Live Demo**  
-https://aluka-analysis.github.io/FUTURE_ML_03/
-
-**API Documentation**  
-https://Aluka-P-resume-screening-api.hf.space/docs
-
-**GitHub Repository**  
-https://github.com/Aluka-Analysis/FUTURE_ML_03
-
----
-
 ## Project Overview
 
 This system automates the resume screening process for recruiters and HR teams. It uses semantic similarity and weighted skill matching to rank candidates against job descriptions.
@@ -32,14 +18,6 @@ A recruiter submits a job description and resumes. The system returns:
 The system supports PDF, DOCX, and TXT file uploads.
 
 ---
-
-## Live Demo
-
-Try the deployed system:
-
-https://aluka-analysis.github.io/FUTURE_ML_03/
-
-The demo includes:
 
 | View | Description |
 |------|-------------|
@@ -168,11 +146,6 @@ Note: Low precision for Data Scientist reflects dataset limitations, not model f
 
 ## Installation
 
-### Clone Repository
-
-git clone https://github.com/Aluka-Analysis/FUTURE_ML_03.git
-cd FUTURE_ML_03
-
 ### Create Virtual Environment
 
 python -m venv venv
@@ -239,7 +212,7 @@ curl -X POST https://Aluka-P-resume-screening-api.hf.space/screen-form \
 
 ## Project Structure
 
-FUTURE_ML_03/
+Resume-SCreening and Ranking System/
 │
 ├── index.html                    # Frontend (all views)
 ├── requirements.txt              # Python dependencies
@@ -329,21 +302,4 @@ This system is designed as a decision support tool, not a decision maker. Key et
 
 ---
 
-## Author
 
-Aluka Precious Oluchukwu
-Machine Learning Engineer
-
-LinkedIn: https://www.linkedin.com/in/aluka-precious-b222a2356
-GitHub: https://github.com/Aluka-Analysis
-Email: alukaprecious4@gmail.com
-
----
-
-## License
-
-MIT
-
----
-
-Built to make hiring faster, fairer, and more transparent.
